@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "887530790266",
+    "project_id": "proyecto-apps-412c2",
+    "storage_bucket": "proyecto-apps-412c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:887530790266:android:4a74668dfa21f23c100ac3",
+        "android_client_info": {
+          "package_name": "com.alvarado.bryan.test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMJButPt8QjFS8M7Llgpxg8Dw2OHrJwdQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
